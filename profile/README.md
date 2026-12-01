@@ -10,7 +10,7 @@
 
 **Universal O2O Infrastructure for Closed-Loop Returnable Assets** 
 
-循環型アセット向け・ゼロフリクション O2O 追跡・運用インフラ | 面向闭环可循环物理资产的 O2O 全链路追踪与运营基础设施 
+循環型アセット向け・ゼロフリクション O2O 追跡・運用インフラ
 
 [![System Landscape](https://img.shields.io/badge/Live_Overview-return.x--hr.net-06C755?style=for-the-badge)](https://return.x-hr.net)
 [![Campus Pilot](https://img.shields.io/badge/Live_Pilot-Keio_SFC_%C2%B7_6_Merchants-1A1D20?style=for-the-badge)](https://return.x-hr.net)
