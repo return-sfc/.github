@@ -1,6 +1,12 @@
 <div align="center">
 
-# Re:Turn System
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/return-sfc/.github/main/profile/assets/re-turn-logo-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/return-sfc/.github/main/profile/assets/re-turn-logo-light.svg">
+  <img alt="Re:Turn System" src="https://raw.githubusercontent.com/return-sfc/.github/main/profile/assets/re-turn-logo-light.svg" width="340">
+</picture>
+
+<br/>
 
 **Universal O2O Infrastructure for Closed-Loop Returnable Assets** 
 
