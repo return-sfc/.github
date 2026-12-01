@@ -31,7 +31,7 @@ Rather than building a single-purpose "cup app," Re:Turn abstracts physical circ
 
 > **`Physical Asset (QR / NFC / UHF RFID)`** ↔ **`User Identity (LINE)`** ↔ **`Touchpoints (Stores / Kiosks)`** ↔ **`Lifecycle (Checkout → Borrow → Return → Reconcile)`**
 
-Validated in live production at **Keio University SFC** across **6 campus merchants**, Re:Turn proves that circular infrastructure can be deployed at a fraction of traditional hardware and cloud costs.
+Originating at **Keio University SFC (Wada Lab)** and validated in live production across **6 campus merchants**, Re:Turn proves that circular infrastructure can be deployed at a fraction of traditional hardware and cloud costs.
 
 ### Universal Application Scenarios
 
@@ -105,11 +105,7 @@ flowchart LR
 
 ## Intellectual Property & Licensing
 
-> **Architected & Engineered End-to-End (Hardware · Mobile · Web · Cloud) by Xu Haoran (Kouzen Jo)**
+> **Architected & Engineered End-to-End (Hardware · Mobile · Web · Cloud) by Xu Haoran (Kouzen Jo) · Keio SFC Wada Lab**
 > **Copyright © 2025–2026 Xu Haoran (Kouzen Jo). All Rights Reserved.**
 
 All source code, hardware integration scripts, UI assets, and documentation under `return-sfc` are proprietary intellectual property. Unauthorized copying, modification, distribution, or commercial use is strictly prohibited without prior written permission. Pilot deployments, academic collaborations, and commercial licensing inquiries are welcome.
-
-`return-sfc` 配下の全ソースコード、ハードウェア連携スクリプト、UIアセットおよびドキュメントの著作権・知的財産権は Xu Haoran (Kouzen Jo) に帰属します。無断複製・改変・再配布・商用利用を固く禁じます。導入実証・共同研究・商用ライセンスのご相談は著作権者までお問い合わせください。
-
-`return-sfc` 组织下全部源代码、硬件集成脚本、界面资源与文档的著作权及知识产权归 Xu Haoran (Kouzen Jo) 所有，保留一切权利。未经事先书面许可严禁复制、修改、分发或商用。欢迎校园/活动试点导入、学术合作及商业授权洽谈。
