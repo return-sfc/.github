@@ -31,7 +31,7 @@ Rather than building a single-purpose "cup app," Re:Turn abstracts physical circ
 
 > **`Physical Asset (QR / NFC / UHF RFID)`** ↔ **`User Identity (LINE)`** ↔ **`Touchpoints (Stores / Kiosks)`** ↔ **`Lifecycle (Checkout → Borrow → Return → Reconcile)`**
 
-Validated in live production at **Keio University SFC** across **6 campus merchants** and **300+ real circulations**, Re:Turn proves that circular infrastructure can be deployed at a fraction of traditional hardware and cloud costs.
+Validated in live production at **Keio University SFC** across **6 campus merchants**, Re:Turn proves that circular infrastructure can be deployed at a fraction of traditional hardware and cloud costs.
 
 ### Universal Application Scenarios
 
